@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Космическая битва</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Great+Vibes&family=Jura:wght@300..700&family=Oswald:wght@200..700&family=Pacifico&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Космическая битва</h1>
+        </header>
+
+        <div class="game-info">
+            <div class="score-board">
+                <span>Очки: <span id="score">0</span></span>
+            </div>
+            <div class="controls">
+                <button id="startBtn" class="btn btn-start">
+                    <i class="fas fa-play"></i> Старт
+                </button>
+                <button id="restartBtn" class="btn btn-restart">
+                    <i class="fas fa-redo"></i> Рестарт
+                </button>
+                <button id="difficultyBtn" class="btn btn-difficulty">
+                    <i class="fas fa-bolt"></i> Сложность
+                </button>
+            </div>
+        </div>
+
+        <div class="game-area-wrapper">
+            <div id="gameArea" class="game-area"></div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
